@@ -1,0 +1,46 @@
+sku_id,sku_name,category,storage_type,uom,shelf_life_days,current_stock,current_supplier_id
+SKU-001,Pork Belly,Fresh Protein,Chilled,kg,4,8.5,SUP-03
+SKU-002,Chicken Thigh Boneless,Fresh Protein,Chilled,kg,4,12.0,SUP-03
+SKU-003,Beef Brisket,Fresh Protein,Chilled,kg,5,15.0,SUP-01
+SKU-004,Beef Eye Round,Fresh Protein,Chilled,kg,4,6.0,SUP-03
+SKU-005,Vietnamese Pork Roll,Fresh Protein,Chilled,kg,7,9.0,SUP-03
+SKU-006,Cured Pork Sausage,Fresh Protein,Chilled,kg,10,5.5,SUP-03
+SKU-007,Raw Peeled Shrimp,Fresh Protein,Frozen,kg,60,14.0,SUP-01
+SKU-008,Pork Liver Pate,Fresh Protein,Chilled,kg,5,4.2,SUP-03
+SKU-009,Large Chicken Eggs,Fresh Protein,Chilled,unit,21,180,SUP-02
+SKU-010,Firm Tofu,Fresh Protein,Chilled,pack,6,16,SUP-03
+SKU-011,Fresh Cilantro,Fresh Produce,Chilled,kg,3,2.1,SUP-03
+SKU-012,English Cucumber,Fresh Produce,Chilled,kg,5,11.0,SUP-02
+SKU-013,Jalapeno Peppers,Fresh Produce,Chilled,kg,7,4.5,SUP-02
+SKU-014,Green Scallions,Fresh Produce,Chilled,kg,4,3.8,SUP-03
+SKU-015,White Onion,Fresh Produce,Ambient,kg,21,22.0,SUP-01
+SKU-016,Daikon Radish,Fresh Produce,Chilled,kg,10,14.0,SUP-03
+SKU-017,Fresh Carrots,Fresh Produce,Chilled,kg,14,16.5,SUP-02
+SKU-018,Fresh Bean Sprouts,Fresh Produce,Chilled,kg,2,3.0,SUP-03
+SKU-019,Thai Basil,Fresh Produce,Chilled,kg,3,1.5,SUP-03
+SKU-020,Fresh Limes,Fresh Produce,Chilled,kg,14,9.0,SUP-02
+SKU-021,French Baguettes,Bakery & Dairy,Ambient,unit,2,45,SUP-03
+SKU-022,Commercial Mayonnaise,Bakery & Dairy,Chilled,liter,45,12.0,SUP-02
+SKU-023,Unsalted Butter,Bakery & Dairy,Chilled,kg,30,6.5,SUP-02
+SKU-024,Unsweetened Soy Milk,Bakery & Dairy,Chilled,liter,14,18.0,SUP-02
+SKU-025,Sweetened Condensed Milk,Bakery & Dairy,Ambient,unit,180,36,SUP-01
+SKU-026,Dried Rice Noodles,Dry Goods,Ambient,kg,365,45.0,SUP-01
+SKU-027,Dried Vermicelli Noodles,Dry Goods,Ambient,kg,365,30.0,SUP-01
+SKU-028,Jasmine Fragrant Rice,Dry Goods,Ambient,kg,365,80.0,SUP-01
+SKU-029,Premium Fish Sauce,Dry Goods,Ambient,liter,365,24.0,SUP-01
+SKU-030,All-Purpose Soy Sauce,Dry Goods,Ambient,liter,365,18.0,SUP-02
+SKU-031,Hoisin Sauce,Dry Goods,Ambient,liter,270,10.0,SUP-01
+SKU-032,Sriracha Chili Sauce,Dry Goods,Ambient,liter,270,12.0,SUP-02
+SKU-033,Canola Cooking Oil,Dry Goods,Ambient,liter,365,40.0,SUP-01
+SKU-034,Granulated White Sugar,Dry Goods,Ambient,kg,730,35.0,SUP-02
+SKU-035,Fine Sea Salt,Dry Goods,Ambient,kg,730,15.0,SUP-02
+SKU-036,Roasted Ground Coffee,Dry Goods,Ambient,kg,180,9.5,SUP-03
+SKU-037,Pho & Five-Spice Pack,Dry Goods,Ambient,pack,365,25,SUP-03
+SKU-038,Kraft Baguette Sleeves,Packaging,Ambient,pack,730,12,SUP-01
+SKU-039,32oz Soup Containers,Packaging,Ambient,pack,730,18,SUP-01
+SKU-040,Medium Takeout Boxes,Packaging,Ambient,pack,730,15,SUP-02
+SKU-041,16oz Cold Drink Cups,Packaging,Ambient,pack,730,20,SUP-01
+SKU-042,Clear Cup Lids,Packaging,Ambient,pack,730,22,SUP-01
+SKU-043,Wrapped Wooden Chopsticks,Packaging,Ambient,pack,730,14,SUP-01
+SKU-044,Dispenser Paper Napkins,Packaging,Ambient,pack,730,10,SUP-02
+SKU-045,Heavy Duty Trash Bags,Packaging,Ambient,pack,730,8,SUP-02

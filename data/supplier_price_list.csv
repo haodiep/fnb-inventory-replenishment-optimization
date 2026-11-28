@@ -1,0 +1,136 @@
+price_id,supplier_id,supplier_name,sku_id,unit_price,lead_time_days,moq,on_time_rate
+PRC-001,SUP-01,MetroFood Wholesale,SKU-001,7.80,3,25,0.92
+PRC-002,SUP-03,FreshValley Produce & Meat,SKU-001,8.60,1,10,0.97
+PRC-003,SUP-04,CityExpress Local Market,SKU-001,10.20,0,1,0.99
+PRC-004,SUP-01,MetroFood Wholesale,SKU-002,6.90,3,25,0.92
+PRC-005,SUP-03,FreshValley Produce & Meat,SKU-002,7.65,1,10,0.97
+PRC-006,SUP-04,CityExpress Local Market,SKU-002,9.10,0,1,0.99
+PRC-007,SUP-01,MetroFood Wholesale,SKU-003,11.20,3,20,0.93
+PRC-008,SUP-02,CostClub Cash & Carry,SKU-003,12.10,1,10,0.96
+PRC-009,SUP-03,FreshValley Produce & Meat,SKU-003,11.80,1,8,0.97
+PRC-010,SUP-02,CostClub Cash & Carry,SKU-004,13.40,1,8,0.96
+PRC-011,SUP-03,FreshValley Produce & Meat,SKU-004,12.90,1,6,0.97
+PRC-012,SUP-04,CityExpress Local Market,SKU-004,15.20,0,1,0.99
+PRC-013,SUP-01,MetroFood Wholesale,SKU-005,7.40,3,15,0.92
+PRC-014,SUP-02,CostClub Cash & Carry,SKU-005,8.10,1,8,0.96
+PRC-015,SUP-03,FreshValley Produce & Meat,SKU-005,8.35,1,5,0.98
+PRC-016,SUP-01,MetroFood Wholesale,SKU-006,8.50,3,12,0.92
+PRC-017,SUP-02,CostClub Cash & Carry,SKU-006,9.20,1,6,0.96
+PRC-018,SUP-03,FreshValley Produce & Meat,SKU-006,9.50,1,5,0.98
+PRC-019,SUP-01,MetroFood Wholesale,SKU-007,13.80,3,20,0.93
+PRC-020,SUP-02,CostClub Cash & Carry,SKU-007,15.10,1,10,0.96
+PRC-021,SUP-04,CityExpress Local Market,SKU-007,17.50,0,1,0.99
+PRC-022,SUP-02,CostClub Cash & Carry,SKU-008,6.80,1,6,0.96
+PRC-023,SUP-03,FreshValley Produce & Meat,SKU-008,6.50,1,4,0.97
+PRC-024,SUP-04,CityExpress Local Market,SKU-008,8.00,0,1,0.99
+PRC-025,SUP-01,MetroFood Wholesale,SKU-009,0.24,3,300,0.93
+PRC-026,SUP-02,CostClub Cash & Carry,SKU-009,0.28,1,180,0.96
+PRC-027,SUP-03,FreshValley Produce & Meat,SKU-009,0.27,1,120,0.97
+PRC-028,SUP-02,CostClub Cash & Carry,SKU-010,2.10,1,15,0.96
+PRC-029,SUP-03,FreshValley Produce & Meat,SKU-010,1.95,1,10,0.98
+PRC-030,SUP-04,CityExpress Local Market,SKU-010,2.50,0,1,0.99
+PRC-031,SUP-02,CostClub Cash & Carry,SKU-011,4.80,1,3,0.95
+PRC-032,SUP-03,FreshValley Produce & Meat,SKU-011,4.40,1,2,0.97
+PRC-033,SUP-04,CityExpress Local Market,SKU-011,5.60,0,1,0.99
+PRC-034,SUP-02,CostClub Cash & Carry,SKU-012,2.45,1,10,0.96
+PRC-035,SUP-03,FreshValley Produce & Meat,SKU-012,2.20,1,8,0.97
+PRC-036,SUP-04,CityExpress Local Market,SKU-012,2.90,0,1,0.99
+PRC-037,SUP-02,CostClub Cash & Carry,SKU-013,4.20,1,4,0.96
+PRC-038,SUP-03,FreshValley Produce & Meat,SKU-013,3.90,1,3,0.97
+PRC-039,SUP-04,CityExpress Local Market,SKU-013,5.00,0,1,0.99
+PRC-040,SUP-02,CostClub Cash & Carry,SKU-014,3.60,1,4,0.95
+PRC-041,SUP-03,FreshValley Produce & Meat,SKU-014,3.30,1,3,0.97
+PRC-042,SUP-04,CityExpress Local Market,SKU-014,4.30,0,1,0.99
+PRC-043,SUP-01,MetroFood Wholesale,SKU-015,1.25,3,25,0.93
+PRC-044,SUP-02,CostClub Cash & Carry,SKU-015,1.45,1,15,0.96
+PRC-045,SUP-03,FreshValley Produce & Meat,SKU-015,1.40,1,10,0.97
+PRC-046,SUP-01,MetroFood Wholesale,SKU-016,1.50,3,20,0.92
+PRC-047,SUP-02,CostClub Cash & Carry,SKU-016,1.70,1,10,0.96
+PRC-048,SUP-03,FreshValley Produce & Meat,SKU-016,1.65,1,8,0.97
+PRC-049,SUP-01,MetroFood Wholesale,SKU-017,1.35,3,20,0.93
+PRC-050,SUP-02,CostClub Cash & Carry,SKU-017,1.55,1,12,0.96
+PRC-051,SUP-03,FreshValley Produce & Meat,SKU-017,1.50,1,10,0.97
+PRC-052,SUP-02,CostClub Cash & Carry,SKU-018,2.30,1,5,0.95
+PRC-053,SUP-03,FreshValley Produce & Meat,SKU-018,2.05,1,4,0.98
+PRC-054,SUP-04,CityExpress Local Market,SKU-018,2.75,0,1,0.99
+PRC-055,SUP-02,CostClub Cash & Carry,SKU-019,6.20,1,2,0.95
+PRC-056,SUP-03,FreshValley Produce & Meat,SKU-019,5.80,1,2,0.97
+PRC-057,SUP-04,CityExpress Local Market,SKU-019,7.10,0,1,0.99
+PRC-058,SUP-01,MetroFood Wholesale,SKU-020,2.80,3,15,0.92
+PRC-059,SUP-02,CostClub Cash & Carry,SKU-020,3.15,1,8,0.96
+PRC-060,SUP-03,FreshValley Produce & Meat,SKU-020,3.05,1,6,0.97
+PRC-061,SUP-02,CostClub Cash & Carry,SKU-021,0.52,1,100,0.96
+PRC-062,SUP-03,FreshValley Produce & Meat,SKU-021,0.48,1,80,0.98
+PRC-063,SUP-04,CityExpress Local Market,SKU-021,0.65,0,10,0.99
+PRC-064,SUP-01,MetroFood Wholesale,SKU-022,4.40,3,12,0.93
+PRC-065,SUP-02,CostClub Cash & Carry,SKU-022,4.95,1,6,0.96
+PRC-066,SUP-04,CityExpress Local Market,SKU-022,5.80,0,1,0.99
+PRC-067,SUP-01,MetroFood Wholesale,SKU-023,9.20,3,10,0.93
+PRC-068,SUP-02,CostClub Cash & Carry,SKU-023,10.10,1,5,0.96
+PRC-069,SUP-04,CityExpress Local Market,SKU-023,11.60,0,1,0.99
+PRC-070,SUP-01,MetroFood Wholesale,SKU-024,2.15,3,24,0.92
+PRC-071,SUP-02,CostClub Cash & Carry,SKU-024,2.45,1,12,0.96
+PRC-072,SUP-04,CityExpress Local Market,SKU-024,2.95,0,1,0.99
+PRC-073,SUP-01,MetroFood Wholesale,SKU-025,2.30,4,48,0.92
+PRC-074,SUP-02,CostClub Cash & Carry,SKU-025,2.60,1,24,0.97
+PRC-075,SUP-04,CityExpress Local Market,SKU-025,3.10,0,1,0.99
+PRC-076,SUP-01,MetroFood Wholesale,SKU-026,2.65,4,40,0.93
+PRC-077,SUP-02,CostClub Cash & Carry,SKU-026,3.05,1,20,0.97
+PRC-078,SUP-04,CityExpress Local Market,SKU-026,3.60,0,1,0.99
+PRC-079,SUP-01,MetroFood Wholesale,SKU-027,2.75,4,30,0.93
+PRC-080,SUP-02,CostClub Cash & Carry,SKU-027,3.15,1,15,0.97
+PRC-081,SUP-04,CityExpress Local Market,SKU-027,3.75,0,1,0.99
+PRC-082,SUP-01,MetroFood Wholesale,SKU-028,1.85,4,80,0.94
+PRC-083,SUP-02,CostClub Cash & Carry,SKU-028,2.15,1,40,0.97
+PRC-084,SUP-04,CityExpress Local Market,SKU-028,2.55,0,5,0.99
+PRC-085,SUP-01,MetroFood Wholesale,SKU-029,3.90,4,24,0.93
+PRC-086,SUP-02,CostClub Cash & Carry,SKU-029,4.45,1,12,0.97
+PRC-087,SUP-04,CityExpress Local Market,SKU-029,5.20,0,1,0.99
+PRC-088,SUP-01,MetroFood Wholesale,SKU-030,2.80,4,20,0.93
+PRC-089,SUP-02,CostClub Cash & Carry,SKU-030,3.25,1,10,0.97
+PRC-090,SUP-04,CityExpress Local Market,SKU-030,3.85,0,1,0.99
+PRC-091,SUP-01,MetroFood Wholesale,SKU-031,4.10,4,15,0.92
+PRC-092,SUP-02,CostClub Cash & Carry,SKU-031,4.65,1,8,0.96
+PRC-093,SUP-04,CityExpress Local Market,SKU-031,5.40,0,1,0.99
+PRC-094,SUP-01,MetroFood Wholesale,SKU-032,4.30,4,15,0.92
+PRC-095,SUP-02,CostClub Cash & Carry,SKU-032,4.85,1,8,0.96
+PRC-096,SUP-04,CityExpress Local Market,SKU-032,5.60,0,1,0.99
+PRC-097,SUP-01,MetroFood Wholesale,SKU-033,2.50,4,36,0.94
+PRC-098,SUP-02,CostClub Cash & Carry,SKU-033,2.85,1,18,0.97
+PRC-099,SUP-04,CityExpress Local Market,SKU-033,3.40,0,1,0.99
+PRC-100,SUP-01,MetroFood Wholesale,SKU-034,1.40,4,40,0.94
+PRC-101,SUP-02,CostClub Cash & Carry,SKU-034,1.65,1,20,0.97
+PRC-102,SUP-04,CityExpress Local Market,SKU-034,2.00,0,1,0.99
+PRC-103,SUP-01,MetroFood Wholesale,SKU-035,0.95,4,20,0.94
+PRC-104,SUP-02,CostClub Cash & Carry,SKU-035,1.15,1,10,0.97
+PRC-105,SUP-04,CityExpress Local Market,SKU-035,1.45,0,1,0.99
+PRC-106,SUP-01,MetroFood Wholesale,SKU-036,12.50,4,12,0.92
+PRC-107,SUP-02,CostClub Cash & Carry,SKU-036,13.80,1,6,0.96
+PRC-108,SUP-03,FreshValley Produce & Meat,SKU-036,14.20,1,5,0.98
+PRC-109,SUP-01,MetroFood Wholesale,SKU-037,3.10,4,25,0.92
+PRC-110,SUP-02,CostClub Cash & Carry,SKU-037,3.55,1,12,0.96
+PRC-111,SUP-03,FreshValley Produce & Meat,SKU-037,3.70,1,10,0.98
+PRC-112,SUP-01,MetroFood Wholesale,SKU-038,6.50,4,15,0.93
+PRC-113,SUP-02,CostClub Cash & Carry,SKU-038,7.40,1,8,0.97
+PRC-114,SUP-04,CityExpress Local Market,SKU-038,8.60,0,1,0.99
+PRC-115,SUP-01,MetroFood Wholesale,SKU-039,11.20,4,20,0.93
+PRC-116,SUP-02,CostClub Cash & Carry,SKU-039,12.60,1,10,0.97
+PRC-117,SUP-04,CityExpress Local Market,SKU-039,14.50,0,1,0.99
+PRC-118,SUP-01,MetroFood Wholesale,SKU-040,9.80,4,15,0.93
+PRC-119,SUP-02,CostClub Cash & Carry,SKU-040,11.10,1,8,0.97
+PRC-120,SUP-04,CityExpress Local Market,SKU-040,12.90,0,1,0.99
+PRC-121,SUP-01,MetroFood Wholesale,SKU-041,8.40,4,20,0.93
+PRC-122,SUP-02,CostClub Cash & Carry,SKU-041,9.50,1,10,0.97
+PRC-123,SUP-04,CityExpress Local Market,SKU-041,11.20,0,1,0.99
+PRC-124,SUP-01,MetroFood Wholesale,SKU-042,4.20,4,20,0.93
+PRC-125,SUP-02,CostClub Cash & Carry,SKU-042,4.85,1,10,0.97
+PRC-126,SUP-04,CityExpress Local Market,SKU-042,5.70,0,1,0.99
+PRC-127,SUP-01,MetroFood Wholesale,SKU-043,5.60,4,15,0.94
+PRC-128,SUP-02,CostClub Cash & Carry,SKU-043,6.40,1,8,0.97
+PRC-129,SUP-04,CityExpress Local Market,SKU-043,7.50,0,1,0.99
+PRC-130,SUP-01,MetroFood Wholesale,SKU-044,7.20,4,12,0.94
+PRC-131,SUP-02,CostClub Cash & Carry,SKU-044,8.25,1,6,0.97
+PRC-132,SUP-04,CityExpress Local Market,SKU-044,9.60,0,1,0.99
+PRC-133,SUP-01,MetroFood Wholesale,SKU-045,10.50,4,10,0.94
+PRC-134,SUP-02,CostClub Cash & Carry,SKU-045,11.90,1,5,0.97
+PRC-135,SUP-04,CityExpress Local Market,SKU-045,13.80,0,1,0.99
